@@ -1,0 +1,945 @@
+<!-- Mirrored from validthemes.net/site-template/examin/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 23 May 2024 19:00:04 GMT -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ========== Meta Tags ========== -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Examin - Education and LMS Template">
+
+    <!-- ========== Page Title ========== -->
+    <title>ISI-SUPTECH</title>
+
+    <!-- ========== Favicon Icon ========== -->
+    <link rel="shortcut icon" href="public/template/assets/img/isi.png" width="120" height="120" type="image/x-icon">
+
+    <!-- ========== Start Stylesheet ========== -->
+    <link href="public/template/assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="public/template/assets/css/font-awesome.min.css" rel="stylesheet" />
+    <link href="public/template/assets/css/flaticon-set.css" rel="stylesheet" />
+    <link href="public/template/assets/css/elegant-icons.css" rel="stylesheet" />
+    <link href="public/template/assets/css/magnific-popup.css" rel="stylesheet" />
+    <link href="public/template/assets/css/owl.carousel.min.css" rel="stylesheet" />
+    <link href="public/template/assets/css/owl.theme.default.min.css" rel="stylesheet" />
+    <link href="public/template/assets/css/animate.css" rel="stylesheet" />
+    <link href="public/template/assets/css/bootsnav.css" rel="stylesheet" />
+    <link href="public/template/style.css" rel="stylesheet">
+    <link href="public/template/assets/css/responsive.css" rel="stylesheet" />
+    <!-- ========== End Stylesheet ========== -->
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+      <script src="public/template/assets/js/html5/html5shiv.min.js"></script>
+      <script src="public/template/assets/js/html5/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- ========== Google Fonts ========== -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:400,500,600,700,800" rel="stylesheet">
+
+</head>
+<body>
+
+
+    <!-- Preloader Start -->
+    <div class="se-pre-con"></div>
+
+    <!-- Preloader Ends -->
+
+    <!-- Start Header Top 
+    ============================================= -->
+    <div class="top-bar-area address-two-lines bg-primary text-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8 address-info">
+                <div class="info box">
+                    <ul>
+                        <li>
+                            <span><i class="fas fa-map"></i> Address</span>Sicap Liberté 3 Nº1977
+                        </li>
+                        <li>
+                            <span><i class="fas fa-envelope-open"></i> Email</span><a href="mailto:suptech@suptech.info">suptech@suptech.info</a>
+                        </li>
+                        <li>
+                            <span><i class="fas fa-phone"></i> Contact</span>00221 33 825 62 10
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="user-login text-right col-md-4">
+                    <a href="https://www.facebook.com/suptech.groupeisi">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.youtube.com/channel/UCZcD9ax5DPW3DBObtBqD2BA">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="public\template\assets\img\ISI Suptech 2024.pdf">
+                    <i class="fas fa-edit"></i> Catalogue
+                    </a>
+                
+            </div>
+        </div>
+    </div>
+</div>
+    <!-- End Header Top -->
+
+    <!-- Header 
+    ============================================= -->
+    <header id="home">
+
+<!-- Start Navigation -->
+ <nav class="navbar navbar-default navbar-sticky bootsnav">
+
+    <!-- Start Top Search -->
+    <div class="container">
+        <div class="row">
+            <div class="top-search">
+                <div class="input-group">
+                    <form action="#">
+                        <input type="text" name="text" class="form-control" placeholder="Search">
+                        <button type="submit">
+                            <i class="fas fa-search"></i>
+                        </button>  
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Top Search -->
+
+    <div class="container">
+
+        <!-- Start Atribute Navigation -->
+        <div class="attr-nav">
+            <ul>
+                <li class="search"><a href="#"><i class="fa fa-search"></i></a></li>
+            </ul>
+        </div>        
+        <!-- End Atribute Navigation -->
+
+        <!-- Start Header Navigation -->
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
+                <i class="fa fa-bars"></i>
+            </button>
+            <a class="navbar-brand" href="ISI-SUPTECH">
+                <img src="public/template/assets/img/isi.png" width="120" height="120" class="logo" alt="Logo">
+            </a>
+        </div>
+        <!-- End Header Navigation -->
+
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="navbar-menu" >
+            <ul class="nav navbar-nav navbar-right"  style="align-items:center" data-in="#" data-out="#">
+                <li class="dropdown">
+                    <a href="ISI-SUPTECH">Acceuil</a>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle active" data-toggle="dropdown" >Le Groupe</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="presentation">Presentation</a></li>
+                        <li><a href="dg">Mot du PDG</a></li>
+                        <li><a href="administration">Administration</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown megamenu-fw">
+                    <a href="nosFormations">Nos Formations</a>
+                    <ul class="dropdown-menu megamenu-content" role="menu">
+                        <li>
+                            <div class="row">
+                                <div class="col-menu col-md-3">
+                                    <h6 class="title">Licences</h6>
+                                    <div class="content">
+                                        <ul class="menu-col">
+                                            <li><a href="informatique">Informatique de Gestion</a></li>
+                                            <li><a href="genieLogiciel">Genie-logiciel</a></li>
+                                            <li><a href="reseauxInformatique">Réseaux & Systèmes</a></li>
+                                            <li><a href="reseauxTelecoms">Réseaux Télécoms</a></li>
+                                            <li><a href="banqueFinance">Banque Finance Assurance</a></li>
+                                            <li><a href="financeCompta">Finance & comptabilité</a></li>
+                                        </ul>
+                                    </div>
+                                </div><!-- end col-3 -->
+                                <div class="col-menu col-md-3">
+                                    <h6 class="title">Masters</h6>
+                                    <div class="content">
+                                    <ul class="menu-col">
+                                            <li><a href="masterInfoGes">Informatique de Gestion</a></li>
+                                            <li><a href="masterGenieLo">Genie-logiciel</a></li>
+                                            <li><a href="masterReseauxInfo">Réseaux & Systèmes</a></li>
+                                            <li><a href="masterReseauxTel">Réseaux Télécoms</a></li>
+                                            <li><a href="masterBanque">Banque Assurance</a></li>
+                                            <li><a href="masterFinance">Finance & comptabilité</a></li>
+                                        </ul>
+                                    </div>
+                                </div><!-- end col-3 -->
+                               <!-- end col-3 -->
+                                <div class="col-menu col-md-3">
+                                    <div class="content">
+                                         <div class="kingster-mega-menu-section-content"> 
+                                                           <img src="public/template/assets/img/isi.png" class="logo" alt="Logo">
+ <span id="span_fd84_0"></br>Est un institut de formation académique et modulaire dans les domaines de la gestion et de l’informatique. ISI- SUPTECH, a été créé en 2003.</span>
+                                         </div>          
+                                    </div>
+                                </div><!-- end col-3 -->
+                            </div><!-- end row -->
+                        </li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="entreprise">Entreprise</a>
+                    
+                </li>
+                <li class="dropdown">
+                    <a href="gallery">Médiathéques</a>
+                    
+                </li>
+                <li class="dropdown">
+                    <a href="https://inscription.isisuptech.com/">Inscription</a>
+                    
+                </li>
+                
+                <li>
+                    <a href="contact">contact</a>
+                </li>
+            </ul>
+        </div><!-- /.navbar-collapse -->
+    </div>
+
+ </nav>
+<!-- End Navigation -->
+
+</header>
+    <!-- End Header -->
+
+    <!-- Start Login Form 
+    ============================================= -->
+    <form action="#" id="login-form" class="mfp-hide white-popup-block">
+        <div class="col-md-4 login-social">
+            <h4>Login with social</h4>
+            <ul>
+                <li class="facebook">
+                    <a href="#">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                </li>
+                <li class="twitter">
+                    <a href="#">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </li>
+                <li class="linkedin">
+                    <a href="#">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div class="col-md-8 login-custom">
+            <h4>login to your registered account!</h4>
+            <div class="col-md-12">
+                <div class="row">
+                    <div class="form-group">
+                        <input class="form-control" placeholder="Email*" type="email">
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-12">
+                <div class="row">
+                    <div class="form-group">
+                        <input class="form-control" placeholder="Password*" type="text">
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-12">
+                <div class="row">
+                    <label for="login-remember"><input type="checkbox" id="login-remember">Remember Me</label>
+                    <a title="Lost Password" href="#" class="lost-pass-link">Lost your password?</a>
+                </div>
+            </div>
+            <div class="col-md-12">
+                <div class="row">
+                    <button type="submit">
+                        Login
+                    </button>
+                </div>
+            </div>
+            <p class="link-bottom">Not a member yet? <a href="#">Register now</a></p>
+        </div>
+    </form>
+    <!-- End Login Form -->
+
+    <!-- Start Register Form 
+    ============================================= -->
+    <form action="#" id="register-form" class="mfp-hide white-popup-block">
+        <div class="col-md-4 login-social">
+            <h4>Register with social</h4>
+            <ul>
+                <li class="facebook">
+                    <a href="#">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                </li>
+                <li class="twitter">
+                    <a href="#">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </li>
+                <li class="linkedin">
+                    <a href="#">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div class="col-md-8 login-custom">
+            <h4>Register a new account</h4>
+            <div class="col-md-12">
+                <div class="row">
+                    <div class="form-group">
+                        <input class="form-control" placeholder="Email*" type="email">
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-12">
+                <div class="row">
+                    <div class="form-group">
+                        <input class="form-control" placeholder="Username*" type="text">
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-12">
+                <div class="row">
+                    <div class="form-group">
+                        <input class="form-control" placeholder="Password*" type="text">
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-12">
+                <div class="row">
+                    <div class="form-group">
+                        <input class="form-control" placeholder="Repeat Password*" type="text">
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-12">
+                <div class="row">
+                    <button type="submit">
+                        Sign up
+                    </button>
+                </div>
+            </div>
+            <p class="link-bottom">Are you a member? <a href="#">Login now</a></p>
+        </div>
+    </form>
+    <!-- End Register Form -->
+
+    <!-- Start Banner 
+    ============================================= -->
+    <div class="banner-area content-top-heading less-paragraph text-normal">
+        <div id="bootcarousel" class="carousel slide animate_text carousel-fade" data-ride="carousel">
+
+            <!-- Wrapper for slides -->
+            <div class="carousel-inner text-light carousel-zoom">
+                <div class="item active">
+                    <div class="slider-thumb " style="background-image: url(public/template/assets/img/banner/photo_2024-05-31_11-09-47.jpg) ;"></div>
+                    
+                </div>
+                <div class="item">
+                    <div class="slider-thumb " style="background-image: url(public/template/assets/img/banner/isi1.jpg);"></div>
+                    
+                </div>
+                <div class="item">
+                    <div class="slider-thumb " style="background-image: url(public/template/assets/img/banner/425345739_902874121534077_4802009755757595986_n.jpg);"></div>
+                    
+                </div>
+            </div>
+            <!-- End Wrapper for slides -->
+
+            <!-- Left and right controls -->
+            <a class="left carousel-control" href="#bootcarousel" data-slide="prev">
+                <i class="fa fa-angle-left"></i>
+                <span class="sr-only">Previous</span>
+            </a>
+            <a class="right carousel-control" href="#bootcarousel" data-slide="next">
+                <i class="fa fa-angle-right"></i>
+                <span class="sr-only">Next</span>
+            </a>
+
+        </div>
+    </div>
+    <!-- End Banner -->
+
+    <!-- Start About 
+    ============================================= -->
+    <div class="about-area default-padding">
+        <div class="container">
+            <div class="row">
+                <div class="about-info">
+                    <div class="col-md-6 thumb">
+                        <img src="public/template/assets/img/1.jpg" alt="Thumb">
+                    </div>
+                    <div class="col-md-6 info">
+                    
+
+
+        
+                        <div style=" text-align: justify; text-justify: inter-word; color: bs-dark-bg-subtle ; " >
+                         L’Institut Supérieur des technologies est un institut d’enseignement supérieur avec une expérience de plus de dix ans d’existence dans la formation continue de type académique et particulièrement dans des domaines tels que l’informatique, la gestion, la comptabilité et l’organisation des entreprises. ISI dispose d’un bureau qui s’occupe des études de conception, d’expérimentation, de réalisation et de conseil dans différents domaines. Aussi il est important de noter que le groupe dispose en son sein des experts de très haut niveau universitaires et spécialistes dans plusieurs domaines de la gestion.L’Institut Supérieur d’Informatique (ISI), par la disponibilité et par l’engagement de son directeur Général à toute action visant la promotion de la jeunesse, est un institut qui justifie d’une expérience de 20 ans dans la formation professionnelle. Créée en 1991, ISI s’active dans la formation académique et modulaire dans les domaines de la gestion et de l’informatique afin de participer à la politique de mise en place par le gouvernement pour développer le secteur de l’Education et de la formation.
+                        </div>
+                        
+                        <a href="presentation" class="btn btn-dark border btn-md">En Savoir Plus</a>
+                    </div>
+                </div>
+               
+                
+            </div>
+        </div>
+    </div>
+    <!-- End About -->
+
+    <!-- Start Why Chose Us 
+    ============================================= -->
+    <div class="wcs-area bg-dark text-light">
+        <div class="container-full">
+            <div class="row">
+                <div class="col-md-6 thumb bg-cover" style="background-image: url(public/template/assets/img/banner/photo_2024-05-18_03-15-39.jpg);"></div>
+                <div class="col-md-6 content">
+                    <div class="site-heading text-left">
+                        <h2>Pourquoi SUPTECH?</h2>
+                        <p style=" text-align: justify; text-justify: inter-word; ">
+                        Bacheliers, étudiants ou professionnels,<br>
+
+L’ISI, est un établissement d’enseignement supérieur dont le projet pédagogique permet de transmettre la pluralité des savoirs et les clés de lecture d’un monde fluide pour les futurs cadres.
+</br>Notre mission est de bien former les futurs leaders, mais aussi, d’accompagner les étudiants issus de l’ensemble de la population afin que chacun d’eux  puisse avoir la chance de devenir un manager.
+</br>Agréé et reconnu par l’état, l’ISI se positionne comme leader dans le domaine de la formation au Sénégal et vous forme dans les meilleures conditions, afin que vous puissiez intégrer le tissu économique sénégalais en particulier et africain en général, conformément à notre crédo, former et bien former. </br>Je vous remercie de nous avoir choisis.
+
+<br>M Abdou SAMBE, PDG du Groupe ISI
+                        </p>
+                    </div>
+
+                    <!-- item -->
+                    
+                    <!-- item -->
+
+                    <!-- item -->
+                    
+                    <!-- item -->
+
+                    <!-- item -->
+                   
+                    <!-- item -->
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Why Chose Us -->
+    <div id="featured-courses" class="featured-courses-area left-details default-padding">
+        <div class="container">
+            <div class="row">
+                <div class="featured-courses-carousel owl-carousel owl-theme">
+                    <!-- Start Single Item -->
+                    <div class="item">
+                        <div class="col-md-5"><br>
+                            <div class="thumb">
+                                <img src="public/template/assets/img/courses/1.jpeg"  alt="Thumb">
+                                <div class="live-view">
+                                    <a href="public/template/assets/img/courses/1.jpeg" class="item popup-link">
+                                        <i class="fa fa-camera"></i>
+                                    </a>
+                                    <a class="popup-youtube" href= "public/template/assets/img/courses/WhatsApp Video 2024-06-06 at 13.23.56_436ca632.mp4" href= "public/template/assets/img/courses/WhatsApp Video 2024-06-06 at 13.23.57_b02ddf14.mp4">
+                                        <i class="fa fa-video"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-7 info">
+                            <h2>
+                                <a href="#">Vie Estudiantine</a>
+                            </h2>
+                            <div style=" text-align: justify; text-justify: inter-word; color: bs-dark-bg-subtle ; ">
+                            La période des études universitaires demeure une phase d'apprentissage intense, d'émotions profondes et de souvenirs précieux pour chaque étudiant. Différentes activités sont mise en œuvre pour créer des liens fort entre les étudiants mais aussi avec ISI-SUPTECH.
+                            </div>
+                            <ul>
+                                <li>
+                                    <i class="fas fa-check-double"></i> 
+                                    <span>Activités culturelles et artistiques</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-double"></i> 
+                                    <span>Activités sportives</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-double"></i> 
+                                    <span>Activités scientifiques</span> 
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-double"></i> 
+                                    <span>Journées d'intégration</span>
+                                </li>
+                            </ul>
+                                <div class="item">
+                                    <div style=" text-align: justify; text-justify: inter-word; color: bs-dark-bg-subtle ; ">Après admission à ISI-SUPTECH, les étudiants peuvent avoir confiance en l'engagement de l’université à leur fournir les informations, l'encadrement, l'accompagnement, et les ressources nécessaires à leur réussiTE..</div>
+                                </div>
+                                <a href="event" class="btn btn-theme effect btn-md" data-animation="animated slideInUp">En Savoir Plus</a>
+
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                    <!-- Start Single Item -->
+                    
+                    <!-- End Single Item -->
+                    <!-- Start Single Item -->
+                    
+                    <!-- End Single Item -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Start Featured Courses 
+    ============================================= -->
+
+    <!-- End Featured Courses -->
+
+    <!-- Start Popular Courses 
+    ============================================= -->
+    <div class="popular-courses circle bg-gray carousel-shadow default-padding">
+        <div class="container">
+            <div class="row">
+                <div class="site-heading text-center">
+                    <div class="col-md-8 col-md-offset-2">
+                        <h2>Nos Départements</h2>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="popular-courses-items popular-courses-carousel owl-carousel owl-theme">
+                        <!-- Single Item -->
+                        <div class="item">
+                            <div class="thumb">
+                                <a href="genieLogiciel">
+                                    <img src="public/template/assets/img/courses/1.jpg" alt="Thumb">
+                                </a>
+                            </div>
+                            <div class="info">
+                                
+                                <h4><a href="informatique">Département Génie-Informatique</a></h4>
+                                <div style=" text-align: justify; text-justify: inter-word; color: bs-dark-bg-subtle ; " >
+                                Le département du Génie Informatique forme les étudiants dans la conception des systèmes d’information, le développement de logiciels, d’applications informatiques, le multimédia et la géomatique, faisant partie de notre quotidien et en réglant des problèmes de gestion de l’information grâce à des solutions avantageuses et ingénieuses.
+                                </div>
+                                
+                            </div>
+                        </div>
+                        <!-- End Single Item -->
+                        <!-- Single Item -->
+                        <div class="item">
+                            <div class="thumb">
+                                <a href="reseauxInformatique">
+                                    <img src="public/template/assets/img/courses/2.jpg" alt="Thumb">
+                                </a>
+                            </div>
+                            <div class="info">
+                                
+                                <h4><a href="reseauxTelecoms">Départements Réseaux&Systèmes</a></h4>
+                                <div style=" text-align: justify; text-justify: inter-word; color: bs-dark-bg-subtle ; ">
+                                Le département Réseaux et Systèmes forme des étudiants capables de concevoir, de paramétrer, de sécuriser et d’administrer des réseaux de données de type IP utilisant les technologies LAN, WAN et WLAN. Il fournit aux entreprises, aux opérateurs et autres, des ingénieurs, des techniciens et spécialistes capables de mobiliser
+                                </div>
+                                
+                            </div>
+                        </div>
+                        <!-- End Single Item -->
+                        <!-- Single Item -->
+                        <div class="item">
+                            <div class="thumb">
+                                <a href="#">
+                                    <img src="public/template/assets/img/courses/3.jpg" alt="Thumb">
+                                </a>
+                            </div>
+                            <div class="info">
+                                
+                                <h4><a href="#">Département Gestion</a></h4>
+                                <div style=" text-align: justify; text-justify: inter-word; color: bs-dark-bg-subtle ; " >
+                                Le département gestion est un démembrement de la direction des études de l’ISI.Il a pour rôle principal de mettre en œuvre tous les programmes de formations professionnalisantes dans le domaine des sciences de gestion.Il est dirigé par un chef de département qui est chargé de coordonner l’ensemble des activités pédagogiques. Il est assisté par des responsables ..
+                                </div>
+                                
+                            </div>
+                        </div>
+                        <!-- End Single Item -->
+                        <!-- Single Item -->
+                        
+                         
+                        <!-- End Single Item -->
+                        <!-- Single Item -->
+                        
+                        <!-- End Single Item -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Popular Courses -->
+
+    <!-- Start Top Categories 
+    ============================================= -->
+    <div id="top-categories" class="top-cat-area default-padding bottom-less">
+        <div class="container">
+            <div class="row">
+                <div class="site-heading text-center">
+                    <div class="col-md-8 col-md-offset-2">
+                        <h2>Nos Partenaires</h2>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="top-cat-items">
+                    <div class="col-md-3 col-sm-6 equal-height">
+                        <div class="item" >
+                            <img src="public/template/assets/img/category/Captureee-1.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 equal-height">
+                        <div class="item" >
+                            <img src="public/template/assets/img/category/3fpt.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 equal-height">
+                        <div class="item">
+                            <img src="public/template/assets/img/category/image-1.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 equal-height">
+                        <div class="item">
+                            <img src="public/template/assets/img/category/logo-cisco.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 equal-height">
+                        <div class="item">
+                            <img src="public/template/assets/img/category/ddd.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 equal-height">
+                        <div class="item">
+                        <img src="public/template/assets/img/category/anaq.png" alt="">
+                            
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 equal-height">
+                        <div class="item">
+                            <img src="public/template/assets/img/category/huawei.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 equal-height">
+                        <div class="item">
+                            <img src="public/template/assets/img/category/cames.png" alt="">
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Top Categories -->
+    <div class="video-area padding-xl text-center bg-fixed text-light " style="background-image: url(public/template/assets/img/banner/isi3.jpg);">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 col-md-offset-2">
+                    <div class="video-heading">
+                        <h2>FAITES UN PETIT TOUR DANS NOTRE CAMPUS</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="video-info">
+                    <div class="overlay-video">
+                    </a>
+                                    <a class="popup-youtube" href= "https://youtu.be/dLpiBVWcQF4">
+                                        <i class="fa fa-video"></i>
+                                    </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Start Advisor Area
+    ============================================= -->
+    <section id="advisor" class="advisor-area bg-gray carousel-shadow default-padding bottom-less">
+        <div class="container">
+            <div class="row">
+                <div class="site-heading text-center">
+                    <div class="col-md-8 col-md-offset-2">
+                        <h2>Administration</h2>
+                        <div style=" text-align: justify; text-justify: inter-word; color: bs-dark-bg-subtle ; ">
+                        L’Institut Supérieur d’informatique est un institut d’enseignement supérieur avec une expérience de plus de dix ans d’existence dans la formation continue de type académique et particulièrement dans des domaines tels que l’informatique, la gestion, la comptabilité et l’organisation des entreprises. ISI dispose d’un bureau qui s’occupe des études de conception, d’expérimentation, de réalisation et de conseil dans différents domaines. Aussi il est important de noter que le groupe dispose en son sein des experts de très haut niveau universitaires et spécialistes dans plusieurs domaines de la gestion.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="advisor-items advisor-carousel-solid owl-carousel owl-theme text-center text-light">
+                        <!-- Single Item -->
+                        
+                        <!-- Single Item -->
+                        <!-- Single Item -->
+                        
+                        <div class="advisor-item">
+                            <div class="info-box">
+                                <img src="public/template/assets/img/advisor/m-sambe (1).jpg" alt="thumb" height="480px">  
+                                <div class="info-title">
+                                    <h4>M.Abdou Samb</h4>
+                                    <span>Directeur du groupe ISI</span>
+                                    
+                                </div>
+                            </div>    
+                        </div>
+                         <div class="advisor-item">
+                            <div class="info-box">
+                                <img src="public/template/assets/img/advisor/isi1.jpg" alt="Thumb">  
+                                <div class="info-title">
+                                    <h4>M.Kara Samb</h4>
+                                    <span>Responsable du Campus</span>
+                                    
+                                </div>
+                            </div>    
+                        </div>
+                        <!-- Single Item -->
+                        <div class="advisor-item">
+                            <div class="info-box">
+                                <img src="public/template/assets/img/advisor/isi2.jpg" alt="Thumb">  
+                                <div class="info-title">
+                                    <h4>Madame Mbene Tall Thioye</h4>
+                                    <span>Assitante Pedagogique</span>
+                                    
+                                </div>
+                            </div>    
+                        </div>
+                        <!-- Single Item -->
+                        <div class="advisor-item">
+                            <div class="info-box">
+                                <img src="public/template/assets/img/advisor/isi3.jpg" alt="Thumb">  
+                                <div class="info-title">
+                                    <h4>M.Samba Ndour</h4>
+                                    <span>Technicien</span>
+                                    
+                                </div>
+                            </div>    
+                        </div> 
+                        <!-- Single Item -->
+                        <!-- Single Item -->
+                        <div class="advisor-item">
+                            <div class="info-box">
+                                <img src="public/template/assets/img/advisor/isi4.jpg" alt="Thumb">  
+                                <div class="info-title">
+                                    <h4>Madame Oumou K Gaye Sidibe</h4>
+                                    <span>Comptable</span>
+                                    
+                                </div>
+                            </div>    
+                        </div>
+                        <!-- Single Item -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--End Advisor Area -->
+
+    <!-- Start Fun Factor 
+    ============================================= -->
+    <div class="fun-factor-area default-padding bottom-less text-center bg-fixed shadow dark-hard" style="background-image: url(public/template/assets/img/banner/425345739_902874121534077_4802009755757595986_n.jpg);">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 col-sm-6 item">
+                    <div class="fun-fact">
+                        <div class="icon">
+                            <i class="flaticon-contract"></i>
+                        </div>
+                        <div class="info">
+                            <span class="timer" data-to="21" data-speed="5000"></span>
+                            <span class="medium">Experience</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 item">
+                    <div class="fun-fact">
+                        <div class="icon">
+                            <i class="flaticon-professor"></i>
+                        </div>
+                        <div class="info">
+                            <span class="timer" data-to="128" data-speed="5000"></span>
+                            <span class="medium">encadrements</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 item">
+                    <div class="fun-fact">
+                        <div class="icon">
+                            <i class="flaticon-online"></i>
+                        </div>
+                        <div class="info">
+                            <span class="timer" data-to="8970" data-speed="5000"></span>
+                            <span class="medium">Etudiants Etrangers</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 item">
+                    <div class="fun-fact">
+                        <div class="icon">
+                            <i class="flaticon-reading"></i>
+                        </div>
+                        <div class="info">
+                            <span class="timer" data-to="640" data-speed="5000"></span>
+                            <span class="medium">Reussite au BTS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Fun Factor -->
+
+    <!-- Start Event
+    ============================================= -->
+
+    <!-- End Event -->
+
+    <!-- Start Registration 
+    ============================================= -->
+    <div class="testimonials-area carousel-shadow default-padding bg-dark text-light">
+        <div class="container">
+            <div class="row">
+                <div class="site-heading text-center">
+                    <div class="col-md-8 col-md-offset-2">
+                        <h2>Témoignages</h2>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="clients-review-carousel owl-carousel owl-theme">
+                        <!-- Single Item -->
+                        <div class="item">
+                            <div class="col-md-5 thumb">
+                                <img src="public/template/assets/img/team/photo_2024-05-18_08-02-46.jpg" alt="Thumb">
+                            </div>
+                            <div class="col-md-7 info">
+                                <p>
+                                Je suis Anta Mane de nationalité Malienne je fais partie de la promotion 2011-2017 en Réseaux Télécom .Je suis reconnaissante envers mon école de formation pour m’avoir fourni les outils et les connaissances nécessaires pour réussir dans ma carrière professionnelle.
+                                </p>
+                                <h4>Anta Mane</h4>
+                                <span>Resp. Programmes, ANAQ-Sup</span>
+                            </div>
+                        </div>
+                        <!-- Single Item -->
+                        <!-- Single Item -->
+                        <div class="item">
+                            <div class="col-md-5 thumb">
+                                <img src="public/template/assets/img/team/IMG_3179-scaled.jpg" alt="Thumb">
+                            </div>
+                            <div class="col-md-7 info">
+                                <p>
+                                Je me nomme Doudou Diéye chef département SARL Energie.Je fais partie de la promotion 2003-2009 en Génie Logiciel. Ma formation m’a inculqué une mentalité d’apprentissage continu et d’adaptabilité aux évolutions rap ides du domaine technologique.
+                                </p>
+                                <h4>Doudou DIEYE</h4>
+                                <span>Chef Département, SARL Energie</span>
+                            </div>
+                        </div>
+                        <!-- Single Item -->
+                        <!-- Single Item -->
+                        
+                        <!-- Single Item -->
+                        <!-- Single Item -->
+                        <div class="item">
+                            <div class="col-md-5 thumb">
+                                <img src="public/template/assets/img/team/320518248_686192376216196_1041587499234573484_n.jpg" alt="Thumb">
+                            </div>
+                            <div class="col-md-7 info">
+                                <p>
+                                Je suis Khadidiatou Faye de nationalité Senegalaise je fais partie de la promotion 2000-2022 en génie Logicie et ancienne presidente de l'AMEA. J’ai connu ISI après l'obtention d emon bac. J’ai acquis une capacité à concevoir et à développer des solutions logicielles robustes et innovante.
+                                </p>
+                                <h4>Khadidiatou Faye</h4>
+                                <span>CEO, </span>
+                            </div>
+                        </div>
+                        <!-- Single Item -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Registration -->
+
+    <!-- Start Testimonials 
+    ============================================= -->
+
+    <!-- End Testimonials -->
+
+    <!-- Start Blog 
+    ============================================= -->
+
+    <!-- End Blog -->
+
+    <!-- Start Clients Area 
+    ============================================= -->
+
+    <!-- End Clients Area -->
+
+    <!-- Start Footer 
+    ============================================= -->
+    <div class="footer-bottom">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="col-md-6">
+                            <p>www.isi-suptech | Copyright 2019</p>
+                        </div>
+                        <div class="col-md-6 text-right link">
+                            <ul>
+                                <li>
+                                    <a href="#">Terms of user</a>
+                                </li>
+                                <li>
+                                    <a href="#">License</a>
+                                </li>
+                                <li>
+                                    <a href="#">Support</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="public/template/assets/js/jquery-1.12.4.min.js"></script>
+    <script src="public/template/assets/js/bootstrap.min.js"></script>
+    <script src="public/template/assets/js/equal-height.min.js"></script>
+    <script src="public/template/assets/js/jquery.appear.js"></script>
+    <script src="public/template/assets/js/jquery.easing.min.js"></script>
+    <script src="public/template/assets/js/jquery.magnific-popup.min.js"></script>
+    <script src="public/template/assets/js/modernizr.custom.13711.js"></script>
+    <script src="public/template/assets/js/owl.carousel.min.js"></script>
+    <script src="public/template/assets/js/wow.min.js"></script>
+    <script src="public/template/assets/js/isotope.pkgd.min.js"></script>
+    <script src="public/template/assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="public/template/assets/js/count-to.js"></script>
+    <script src="public/template/assets/js/loopcounter.js"></script>
+    <script src="public/template/assets/js/jquery.nice-select.min.js"></script>
+    <script src="public/template/assets/js/bootsnav.js"></script>
+    <script src="public/template/assets/js/main.js"></script>
+
+</body>
+
+<!-- Mirrored from validthemes.net/site-template/examin/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 23 May 2024 19:23:40 GMT -->
+</html>
+    <!-- End Footer -->
+
+    <!-- jQuery Frameworks
+    ============================================= -->
